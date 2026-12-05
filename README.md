@@ -8,6 +8,8 @@ The following are not implemented: pruning of `crv_bits`/`A_n` and sync prefix
 hashes, monitors, subject subscription, revocation-request authentication, RP
 staleness policy and cosigner bootstrap / restart from a signing record.
 
+Acknowledgment: Cursor's agent was used to clean up the code by removing unused imports and variables.
+
 ## How to run
 
 Requires Go 1.24+.
